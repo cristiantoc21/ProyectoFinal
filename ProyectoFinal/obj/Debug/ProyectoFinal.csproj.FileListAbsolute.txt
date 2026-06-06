@@ -1,0 +1,58 @@
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\bin\Debug\ProyectoFinal.exe.config
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\bin\Debug\ProyectoFinal.exe
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\bin\Debug\ProyectoFinal.pdb
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.csproj.AssemblyReference.cache
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.Form1.resources
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.Properties.Resources.resources
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.csproj.GenerateResource.cache
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.csproj.CoreCompileInputs.cache
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.exe
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.pdb
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.csproj.AssemblyReference.cache
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.exe
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.pdb
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\bin\Debug\ProyectoFinal.exe.config
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\bin\Debug\ProyectoFinal.exe
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\bin\Debug\ProyectoFinal.pdb
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\bin\Debug\System.Buffers.dll
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\bin\Debug\System.IO.Pipelines.dll
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\bin\Debug\System.Memory.dll
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\bin\Debug\System.Text.Json.dll
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\bin\Debug\System.Buffers.xml
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\bin\Debug\System.IO.Pipelines.xml
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\bin\Debug\System.Memory.xml
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\bin\Debug\System.Text.Json.xml
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.Form1.resources
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.Properties.Resources.resources
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.csproj.GenerateResource.cache
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.csproj.CoreCompileInputs.cache
+C:\Users\CRIS\Downloads\ProyectoFinal (2)\ProyectoFinal\ProyectoFinal\obj\Debug\Proyecto.489DB05A.Up2Date
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\bin\Debug\System.Buffers.dll
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\bin\Debug\System.IO.Pipelines.dll
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\bin\Debug\System.Memory.dll
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\bin\Debug\System.Text.Json.dll
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\bin\Debug\System.Buffers.xml
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\bin\Debug\System.IO.Pipelines.xml
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\bin\Debug\System.Memory.xml
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\bin\Debug\System.Text.Json.xml
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\pc_geovanni\Desktop\ProyectoFinal\ProyectoFinal\obj\Debug\Proyecto.489DB05A.Up2Date

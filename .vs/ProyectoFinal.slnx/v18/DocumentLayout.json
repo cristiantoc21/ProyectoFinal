@@ -1,0 +1,184 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pc_geovanni\\Desktop\\ProyectoFinal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ECC1C68F-AF53-4740-97C5-FC92BE7310AC}|ProyectoFinal\\ProyectoFinal.csproj|c:\\users\\pc_geovanni\\desktop\\proyectofinal\\proyectofinal\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECC1C68F-AF53-4740-97C5-FC92BE7310AC}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECC1C68F-AF53-4740-97C5-FC92BE7310AC}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\pc_geovanni\\Desktop\\ProyectoFinal\\proyectofinal\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{ECC1C68F-AF53-4740-97C5-FC92BE7310AC}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECC1C68F-AF53-4740-97C5-FC92BE7310AC}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\pc_geovanni\\Desktop\\ProyectoFinal\\proyectofinal\\bomba.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECC1C68F-AF53-4740-97C5-FC92BE7310AC}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\bomba.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECC1C68F-AF53-4740-97C5-FC92BE7310AC}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\pc_geovanni\\Desktop\\ProyectoFinal\\proyectofinal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECC1C68F-AF53-4740-97C5-FC92BE7310AC}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pc_geovanni\\Desktop\\ProyectoFinal\\ProyectoFinal\\bin\\Debug\\abastecimientos.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ProyectoFinal\\bin\\Debug\\abastecimientos.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECC1C68F-AF53-4740-97C5-FC92BE7310AC}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\pc_geovanni\\Desktop\\ProyectoFinal\\proyectofinal\\abastecimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECC1C68F-AF53-4740-97C5-FC92BE7310AC}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\abastecimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CRIS\\AppData\\Local\\Temp\\.vsdbgsrc\\bf68b131e4985c9b62afa36225e61f1daa7a9628e89f2243e3b76469f31cc9b4\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECC1C68F-AF53-4740-97C5-FC92BE7310AC}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\pc_geovanni\\Desktop\\ProyectoFinal\\proyectofinal\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECC1C68F-AF53-4740-97C5-FC92BE7310AC}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\pc_geovanni\\Desktop\\ProyectoFinal\\ProyectoFinal\\Form1.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Form1.cs",
+              "ToolTip": "C:\\Users\\pc_geovanni\\Desktop\\ProyectoFinal\\ProyectoFinal\\Form1.cs",
+              "RelativeToolTip": "ProyectoFinal\\Form1.cs",
+              "ViewState": "AgIAAEUDAAAAAAAAAAAUwIYDAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T02:48:45.621Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "abastecimientos.json",
+              "DocumentMoniker": "C:\\Users\\pc_geovanni\\Desktop\\ProyectoFinal\\ProyectoFinal\\bin\\Debug\\abastecimientos.json",
+              "RelativeDocumentMoniker": "ProyectoFinal\\bin\\Debug\\abastecimientos.json",
+              "ToolTip": "C:\\Users\\pc_geovanni\\Desktop\\ProyectoFinal\\ProyectoFinal\\bin\\Debug\\abastecimientos.json",
+              "RelativeToolTip": "ProyectoFinal\\bin\\Debug\\abastecimientos.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-05T01:50:47.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\pc_geovanni\\Desktop\\ProyectoFinal\\ProyectoFinal\\Form1.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Form1.cs",
+              "ToolTip": "C:\\Users\\pc_geovanni\\Desktop\\ProyectoFinal\\ProyectoFinal\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "ProyectoFinal\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T02:24:29.512Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\pc_geovanni\\Desktop\\ProyectoFinal\\ProyectoFinal\\Class1.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Class1.cs",
+              "ToolTip": "C:\\Users\\pc_geovanni\\Desktop\\ProyectoFinal\\ProyectoFinal\\Class1.cs",
+              "RelativeToolTip": "ProyectoFinal\\Class1.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T20:49:35.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Bomba.cs",
+              "DocumentMoniker": "C:\\Users\\pc_geovanni\\Desktop\\ProyectoFinal\\ProyectoFinal\\Bomba.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Bomba.cs",
+              "ToolTip": "C:\\Users\\pc_geovanni\\Desktop\\ProyectoFinal\\ProyectoFinal\\Bomba.cs",
+              "RelativeToolTip": "ProyectoFinal\\Bomba.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA8wB8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T18:33:54.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Abastecimiento.cs",
+              "DocumentMoniker": "C:\\Users\\pc_geovanni\\Desktop\\ProyectoFinal\\ProyectoFinal\\Abastecimiento.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Abastecimiento.cs",
+              "ToolTip": "C:\\Users\\pc_geovanni\\Desktop\\ProyectoFinal\\ProyectoFinal\\Abastecimiento.cs",
+              "RelativeToolTip": "ProyectoFinal\\Abastecimiento.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T02:24:56.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\CRIS\\AppData\\Local\\Temp\\.vsdbgsrc\\bf68b131e4985c9b62afa36225e61f1daa7a9628e89f2243e3b76469f31cc9b4\\Form1.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\CRIS\\AppData\\Local\\Temp\\.vsdbgsrc\\bf68b131e4985c9b62afa36225e61f1daa7a9628e89f2243e3b76469f31cc9b4\\Form1.cs",
+              "ToolTip": "C:\\Users\\CRIS\\AppData\\Local\\Temp\\.vsdbgsrc\\bf68b131e4985c9b62afa36225e61f1daa7a9628e89f2243e3b76469f31cc9b4\\Form1.cs",
+              "RelativeToolTip": "..\\..\\..\\CRIS\\AppData\\Local\\Temp\\.vsdbgsrc\\bf68b131e4985c9b62afa36225e61f1daa7a9628e89f2243e3b76469f31cc9b4\\Form1.cs",
+              "ViewState": "AgIAAGkBAAAAAAAAAAAAwHwBAAAEAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T00:53:09.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\pc_geovanni\\Desktop\\ProyectoFinal\\ProyectoFinal\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\pc_geovanni\\Desktop\\ProyectoFinal\\ProyectoFinal\\Form1.Designer.cs",
+              "RelativeToolTip": "ProyectoFinal\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T00:31:57.414Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

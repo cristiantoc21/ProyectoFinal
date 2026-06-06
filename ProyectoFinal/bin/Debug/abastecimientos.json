@@ -1,0 +1,204 @@
+[
+  {
+    "Persona": null,
+    "Fecha": "2026-06-04T19:47:55.8257621-06:00",
+    "Gastado": 0,
+    "Litros": 0,
+    "Preciolitro": 10,
+    "Tipo": "1",
+    "Bomba": 1
+  },
+  {
+    "Persona": null,
+    "Fecha": "2026-06-04T19:53:00.9410453-06:00",
+    "Gastado": 0,
+    "Litros": 0,
+    "Preciolitro": 10,
+    "Tipo": "1",
+    "Bomba": 1
+  },
+  {
+    "Persona": null,
+    "Fecha": "2026-06-04T20:05:28.0422282-06:00",
+    "Gastado": 9.7099999999999991,
+    "Litros": 0.97099999999999997,
+    "Preciolitro": 10,
+    "Tipo": "1",
+    "Bomba": 1
+  },
+  {
+    "Persona": null,
+    "Fecha": "2026-06-04T20:11:20.4788427-06:00",
+    "Gastado": 37.579999999999998,
+    "Litros": 3.758,
+    "Preciolitro": 10,
+    "Tipo": "2",
+    "Bomba": 1
+  },
+  {
+    "Persona": null,
+    "Fecha": "2026-06-04T20:11:22.4751597-06:00",
+    "Gastado": 40.309999999999995,
+    "Litros": 4.0309999999999997,
+    "Preciolitro": 10,
+    "Tipo": "2",
+    "Bomba": 1
+  },
+  {
+    "Persona": null,
+    "Fecha": "2026-06-04T20:13:26.6776706-06:00",
+    "Gastado": 17.18,
+    "Litros": 1.718,
+    "Preciolitro": 10,
+    "Tipo": "2",
+    "Bomba": 1
+  },
+  {
+    "Persona": null,
+    "Fecha": "2026-06-04T20:18:45.4988103-06:00",
+    "Gastado": 17.960000000000001,
+    "Litros": 1.796,
+    "Preciolitro": 10,
+    "Tipo": "1",
+    "Bomba": 1
+  },
+  {
+    "Persona": null,
+    "Fecha": "2026-06-04T20:20:36.5461979-06:00",
+    "Gastado": 20.109999999999999,
+    "Litros": 2.0110000000000001,
+    "Preciolitro": 10,
+    "Tipo": "",
+    "Bomba": 1
+  },
+  {
+    "Persona": null,
+    "Fecha": "2026-06-04T20:21:42.4590577-06:00",
+    "Gastado": 8.6699999999999999,
+    "Litros": 0.86699999999999999,
+    "Preciolitro": 10,
+    "Tipo": "",
+    "Bomba": 1
+  },
+  {
+    "Persona": null,
+    "Fecha": "2026-06-04T20:23:16.7879076-06:00",
+    "Gastado": 9.7300000000000004,
+    "Litros": 0.97299999999999998,
+    "Preciolitro": 10,
+    "Tipo": "",
+    "Bomba": 1
+  },
+  {
+    "Persona": null,
+    "Fecha": "2026-06-04T20:24:13.4901611-06:00",
+    "Gastado": 3.6699999999999999,
+    "Litros": 0.36699999999999999,
+    "Preciolitro": 10,
+    "Tipo": "2",
+    "Bomba": 1
+  },
+  {
+    "Persona": null,
+    "Fecha": "2026-06-04T20:25:10.7458582-06:00",
+    "Gastado": 10.109999999999999,
+    "Litros": 1.0109999999999999,
+    "Preciolitro": 10,
+    "Tipo": "1",
+    "Bomba": 1
+  },
+  {
+    "Persona": null,
+    "Fecha": "2026-06-04T20:25:46.2823593-06:00",
+    "Gastado": 1.6900000000000002,
+    "Litros": 0.16900000000000001,
+    "Preciolitro": 10,
+    "Tipo": "1",
+    "Bomba": 1
+  },
+  {
+    "Persona": null,
+    "Fecha": "2026-06-04T20:51:19.3733703-06:00",
+    "Gastado": 44.980000000000004,
+    "Litros": 4.4980000000000002,
+    "Preciolitro": 10,
+    "Tipo": "1",
+    "Bomba": 1
+  },
+  {
+    "Persona": null,
+    "Fecha": "2026-06-04T20:57:01.9263443-06:00",
+    "Gastado": 10.16,
+    "Litros": 1.016,
+    "Preciolitro": 10,
+    "Tipo": "1",
+    "Bomba": 1
+  },
+  {
+    "Persona": null,
+    "Fecha": "2026-06-04T21:03:07.0164723-06:00",
+    "Gastado": 0.42000000000000004,
+    "Litros": 0.042000000000000003,
+    "Preciolitro": 10,
+    "Tipo": "2",
+    "Bomba": 1
+  },
+  {
+    "Persona": null,
+    "Fecha": "2026-06-04T21:04:49.9001764-06:00",
+    "Gastado": 0.42000000000000004,
+    "Litros": 0.042000000000000003,
+    "Preciolitro": 10,
+    "Tipo": "2",
+    "Bomba": 1
+  },
+  {
+    "Persona": null,
+    "Fecha": "2026-06-04T21:06:20.9160642-06:00",
+    "Gastado": 10.16,
+    "Litros": 1.016,
+    "Preciolitro": 10,
+    "Tipo": "1",
+    "Bomba": 1
+  },
+  {
+    "Persona": null,
+    "Fecha": "2026-06-04T21:24:09.7444577-06:00",
+    "Gastado": 10.02,
+    "Litros": 1.002,
+    "Preciolitro": 10,
+    "Tipo": "1",
+    "Bomba": 1
+  },
+  {
+    "Persona": null,
+    "Fecha": "2026-06-04T21:34:26.5812878-06:00",
+    "Gastado": 0.70999999999999996,
+    "Litros": 0.070999999999999994,
+    "Preciolitro": 10,
+    "Tipo": "1",
+    "Bomba": 1
+  },
+  {
+    "Persona": null,
+    "Fecha": "2026-06-04T21:36:11.8296385-06:00",
+    "Gastado": 9.9600000000000009,
+    "Litros": 0.996,
+    "Preciolitro": 10,
+    "Tipo": "1",
+    "Bomba": 1
+  },
+  {
+    "Persona": {
+      "Id": 1,
+      "Nombre": "Geovanni",
+      "Apellido": "cOYOY"
+    },
+    "Fecha": "2026-06-04T21:38:07.3747798-06:00",
+    "Gastado": 3.6699999999999999,
+    "Litros": 0.36699999999999999,
+    "Preciolitro": 10,
+    "Tipo": "1",
+    "Bomba": 1
+  }
+]
