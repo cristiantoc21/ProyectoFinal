@@ -1,0 +1,383 @@
+#include <LiquidCrystal_I2C.h>
+#include <Wire.h>
+
+LiquidCrystal_I2C lcd(0x27, 20, 4);
+
+
+// BOMBA 1
+
+
+const byte bomba1 = 12;
+const byte valvula1 = 13;
+const byte sensorFlujo1 = 2;
+const byte sensorTanque1 = 11;
+
+
+// BOMBA 2
+
+
+const byte bomba2 = 8;
+const byte valvula2 = 9;
+const byte sensorFlujo2 = 3;
+const byte sensorTanque2 = 10;
+
+// VARIABLES BOMBA 1
+
+
+volatile double flujo1 = 0.0;
+double litrosObjetivo1 = 0.0;
+bool llenando1 = false;
+
+
+// VARIABLES BOMBA 2
+
+
+volatile double flujo2 = 0.0;
+double litrosObjetivo2 = 0.0;
+bool llenando2 = false;
+
+void setup()
+{
+    Serial.begin(9600);
+
+    lcd.init();
+    lcd.backlight();
+    lcd.clear();
+
+    lcd.setCursor(0, 0);
+    lcd.print("Sistema Dual");
+
+    pinMode(bomba1, OUTPUT);
+    pinMode(valvula1, OUTPUT);
+    pinMode(sensorTanque1, INPUT_PULLUP);
+
+    pinMode(bomba2, OUTPUT);
+    pinMode(valvula2, OUTPUT);
+    pinMode(sensorTanque2, INPUT_PULLUP);
+
+    pinMode(sensorFlujo1, INPUT_PULLUP);
+    pinMode(sensorFlujo2, INPUT_PULLUP);
+
+    digitalWrite(bomba1, LOW);
+    digitalWrite(valvula1, LOW);
+
+    digitalWrite(bomba2, LOW);
+    digitalWrite(valvula2, LOW);
+
+    attachInterrupt(
+        digitalPinToInterrupt(sensorFlujo1),
+        pulse1,
+        RISING);
+
+    attachInterrupt(
+        digitalPinToInterrupt(sensorFlujo2),
+        pulse2,
+        RISING);
+
+    delay(1000);
+
+    Serial.println("SISTEMA_LISTO");
+}
+
+
+void loop()
+{
+    recibirComandos();
+
+    revisarTanqueLleno();
+
+    controlarBomba1();
+
+    controlarBomba2();
+
+    actualizarLCD();
+}
+
+
+
+void recibirComandos()
+{
+    if (!Serial.available())
+        return;
+
+    String dato =
+        Serial.readStringUntil('\n');
+
+    dato.trim();
+
+    if (dato == "START")
+    {
+        flujo1 = 0;
+        litrosObjetivo1 = 999999;
+        llenando1 = true;
+
+        digitalWrite(bomba1, HIGH);
+        digitalWrite(valvula1, HIGH);
+
+        Serial.println("INICIANDO");
+
+        return;
+    }
+
+    
+    // STOP BOMBA 1
+
+
+    if (dato == "STOP")
+    {
+        digitalWrite(bomba1, LOW);
+        digitalWrite(valvula1, LOW);
+
+        llenando1 = false;
+
+        Serial.println("DETENIDO");
+
+        Serial.print("TOTAL:");
+        Serial.println(flujo1, 3);
+
+        return;
+    }
+    // START BOMBA 2
+
+
+    if (dato == "START2")
+    {
+        flujo2 = 0;
+        litrosObjetivo2 = 999999;
+        llenando2 = true;
+
+        digitalWrite(bomba2, HIGH);
+        digitalWrite(valvula2, HIGH);
+
+        Serial.println("INICIANDO2");
+
+        return;
+    }
+
+   
+    // STOP BOMBA 2
+ 
+
+    if (dato == "STOP2")
+    {
+        digitalWrite(bomba2, LOW);
+        digitalWrite(valvula2, LOW);
+
+        llenando2 = false;
+
+        Serial.println("DETENIDO2");
+
+        Serial.print("TOTAL2:");
+        Serial.println(flujo2, 3);
+
+        return;
+    }
+
+    // PREPAGO BOMBA 2
+    // Formato: B2:10.5
+
+
+    if (dato.startsWith("B2:"))
+    {
+        dato.replace("B2:", "");
+
+        litrosObjetivo2 = dato.toFloat();
+
+        if (litrosObjetivo2 > 0)
+        {
+            flujo2 = 0;
+
+            llenando2 = true;
+
+            digitalWrite(bomba2, HIGH);
+            digitalWrite(valvula2, HIGH);
+
+            Serial.println("INICIANDO2");
+
+            Serial.print("OBJETIVO2:");
+            Serial.println(litrosObjetivo2, 3);
+        }
+
+        return;
+    }
+
+
+    // PREPAGO BOMBA 1
+
+
+    litrosObjetivo1 = dato.toFloat();
+
+    if (litrosObjetivo1 > 0)
+    {
+        flujo1 = 0;
+
+        llenando1 = true;
+
+        digitalWrite(bomba1, HIGH);
+        digitalWrite(valvula1, HIGH);
+
+        Serial.println("INICIANDO");
+
+        Serial.print("OBJETIVO:");
+        Serial.println(litrosObjetivo1, 3);
+    }
+}
+
+
+// TANQUE LLENO
+
+
+void revisarTanqueLleno()
+{
+    if (llenando1 &&
+        digitalRead(sensorTanque1) == LOW)
+    {
+        digitalWrite(bomba1, LOW);
+        digitalWrite(valvula1, LOW);
+
+        llenando1 = false;
+
+        Serial.println("TANQUE_LLENO");
+
+        Serial.print("TOTAL:");
+        Serial.println(flujo1, 3);
+    }
+
+    if (llenando2 &&
+        digitalRead(sensorTanque2) == LOW)
+    {
+        digitalWrite(bomba2, LOW);
+        digitalWrite(valvula2, LOW);
+
+        llenando2 = false;
+
+        Serial.println("TANQUE_LLENO2");
+
+        Serial.print("TOTAL2:");
+        Serial.println(flujo2, 3);
+    }
+}
+
+
+// CONTROL BOMBA 1
+
+
+void controlarBomba1()
+{
+    static unsigned long ultimoEnvio1 = 0;
+
+    if (!llenando1)
+        return;
+
+    if (millis() - ultimoEnvio1 >= 200)
+    {
+        ultimoEnvio1 = millis();
+
+        Serial.print("LITROS:");
+        Serial.println(flujo1, 3);
+    }
+
+    if (flujo1 >= litrosObjetivo1)
+    {
+        digitalWrite(bomba1, LOW);
+        digitalWrite(valvula1, LOW);
+
+        llenando1 = false;
+
+        Serial.println("COMPLETADO");
+
+        Serial.print("TOTAL:");
+        Serial.println(flujo1, 3);
+    }
+}
+
+// CONTROL BOMBA 2
+
+
+void controlarBomba2()
+{
+    static unsigned long ultimoEnvio2 = 0;
+
+    if (!llenando2)
+        return;
+
+    if (millis() - ultimoEnvio2 >= 200)
+    {
+        ultimoEnvio2 = millis();
+
+        Serial.print("LITROS2:");
+        Serial.println(flujo2, 3);
+    }
+
+    if (flujo2 >= litrosObjetivo2)
+    {
+        digitalWrite(bomba2, LOW);
+        digitalWrite(valvula2, LOW);
+
+        llenando2 = false;
+
+        Serial.println("COMPLETADO2");
+
+        Serial.print("TOTAL2:");
+        Serial.println(flujo2, 3);
+    }
+}
+
+
+// LCD
+
+
+void actualizarLCD()
+{
+    static unsigned long ultimoLCD = 0;
+
+    if (millis() - ultimoLCD < 300)
+        return;
+
+    ultimoLCD = millis();
+
+    lcd.setCursor(0, 0);
+    lcd.print("B1 ");
+    lcd.print(flujo1, 2);
+    lcd.print("/");
+    lcd.print(litrosObjetivo1, 2);
+    lcd.print("L      ");
+
+    lcd.setCursor(0, 1);
+    lcd.print("B2 ");
+    lcd.print(flujo2, 2);
+    lcd.print("/");
+    lcd.print(litrosObjetivo2, 2);
+    lcd.print("L      ");
+
+    lcd.setCursor(0, 2);
+
+    if (llenando1)
+        lcd.print("B1 DISPENSANDO   ");
+    else
+        lcd.print("B1 DETENIDA      ");
+
+    lcd.setCursor(0, 3);
+
+    if (llenando2)
+        lcd.print("B2 DISPENSANDO   ");
+    else
+        lcd.print("B2 DETENIDA      ");
+}
+
+// INTERRUPCION SENSOR 1
+
+
+void pulse1()
+{
+    flujo1 += (1.0 / 450.0);
+}
+
+
+// INTERRUPCION SENSOR 2
+
+
+void pulse2()
+{
+    flujo2 += (1.0 / 450.0);
+}
